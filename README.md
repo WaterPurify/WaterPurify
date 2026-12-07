@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066b2,50:0d98ba,100:002ed4&height=200&section=header&text=Youngsu%20Jo&fontSize=60&fontAlignY=38&desc=AI%20Research%20Engineer%20%C2%B7%20Medical%20AI%20%C2%B7%20Computer%20Vision&descSize=20&descAlignY=60&animation=twinkling&fontColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066b2,50:0d98ba,100:002ed4&height=200&section=header&text=Youngsu%20Jo&fontSize=60&fontAlignY=38&desc=AI%20Research%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20Deep%20Learning&descSize=20&descAlignY=60&animation=twinkling&fontColor=ffffff" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=1E90FF&center=true&vCenter=true&width=620&lines=Medical+AI+%C2%B7+Endoscopy+%C2%B7+ECG;Data-Centric+Model+Improvement;From+error+analysis+to+product+deployment" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=1E90FF&center=true&vCenter=true&width=620&lines=Computer+Vision+%C2%B7+Self-Supervised+Learning;Data-Centric+Model+Improvement;From+error+analysis+to+deployment" alt="Typing SVG" /></a>
 
 <a href="mailto:ysjo032468@gmail.com"><img src="https://img.shields.io/badge/Email-ysjo032468@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="./portfolio/YoungsuJo_AI_Research_Portfolio.pdf"><img src="https://img.shields.io/badge/Portfolio-PDF-0066b2?style=flat-square&logo=adobeacrobatreader&logoColor=white"/></a>
@@ -15,22 +15,23 @@
 
 ## 👋 About Me
 
-의료 영상·생체신호 기반 **AI 연구원**입니다. 실제 추론 오류를 분석해 원인을 찾고, **데이터셋 재설계 · 학습 전략 · Video-Level 검증**으로 모델을 개선한 뒤 제품 배포까지 이어가는 일을 합니다.
+I'm an **AI Research Engineer** who improves models by finding where they actually fail. I analyze real inference errors, redesign datasets and class definitions, choose training strategies that fit the problem, and validate at the level the product cares about, all the way to deployment.
 
-- 🏥 **Medical AI** — 내시경 영상 (Selector · Cecum Detection · OCR), 12-Lead ECG 부정맥 예측
+- 👁️ **Computer Vision** — image/video classification, detection, super-resolution
 - 🔍 **Data-Centric** — Error Analysis → Dataset Curation → Class Redesign → Re-training
-- 🚀 **Real-World** — 실제 검사 영상 Video Test, 제품 판정 로직 시뮬레이션, 모델 암호화 배포
-- 📄 **Research** — 논문 5편 (SCI 공동 제1저자 포함), NTIRE 2022 (CVPR Workshops) Real 5위
+- 🧠 **Representation Learning** — Masked self-supervised pre-training with ViT, fine-tuning
+- 🚀 **Real-World Validation** — video-level evaluation, product-logic simulation, encrypted model deployment
+- 📄 **Research** — 5 publications (incl. SCI co-first author), NTIRE 2022 (CVPR Workshops) 5th place, Real track
 
 <br>
 
 ## 💼 Experience
 
-| Period | Company | Role |
+| Period | Organization | Role |
 |:--|:--|:--|
-| 2025.10 – Present | **아이넥스 코퍼레이션** | AI 연구원 · 내시경 AI (Selector · Cecum · OCR · 데이터 구축) |
-| 2024.10 – 2025.10 | **시너지에이아이** | AI 연구원 · 12-Lead ECG SSL 부정맥 예측 |
-| 2021.10 – 2023.09 | **서강대학교 × 삼성전자 산학** | 대학원 연구 · SEM Super-Resolution, Blind SR |
+| 2025.10 – Present | **Ainex Corporation** | AI Research Engineer · Video classification, detection, data pipelines |
+| 2024.10 – 2025.10 | **Synergy AI** | AI Research Engineer · Self-supervised learning for signal prediction |
+| 2021.10 – 2023.09 | **Sogang University × Samsung Electronics** | Graduate Researcher · Super-resolution, anomaly detection |
 
 <br>
 
@@ -38,10 +39,10 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><b>Endoscopy Selector</b><br><h3>0.731 → 0.953</h3>Accuracy (4-Class)</td>
-<td align="center" width="25%"><b>ECG Arrhythmia</b><br><h3>0.60 → 0.80</h3>AUROC (5-Fold CV)</td>
-<td align="center" width="25%"><b>Cecum Detection</b><br><h3>17.8% → 5.6%</h3>False Positive (EPK8020)</td>
-<td align="center" width="25%"><b>Data Build</b><br><h3>9,065 videos</h3>16.2TB · 1,324 h</td>
+<td align="center" width="25%"><b>Frame Classifier</b><br><h3>0.731 → 0.953</h3>Accuracy (4-class)</td>
+<td align="center" width="25%"><b>SSL Pre-training</b><br><h3>0.60 → 0.80</h3>AUROC (5-fold CV)</td>
+<td align="center" width="25%"><b>Detection False Positives</b><br><h3>17.8% → 5.6%</h3>Video-level</td>
+<td align="center" width="25%"><b>Data Pipeline</b><br><h3>9,065 videos</h3>16.2 TB · 1,324 h</td>
 </tr>
 </table>
 
@@ -50,49 +51,49 @@
 ## 🔬 Projects
 
 <details open>
-<summary><b>01. 내시경 Selector 분류 모델 개선 & OCR 자동 검수</b> · 아이넥스 코퍼레이션 · 2025.10 – 2026.10</summary>
+<summary><b>01. Data-Centric Redesign of a Real-Time Frame Classifier + OCR Auto-Validation</b> · Ainex · 2025.10 – 2026.10</summary>
 <br>
 
-- **Problem** — 7-Class 구조에서 NBI 영상의 Outbody 오분류, Info/Uninfo 혼동. 전체 화면 OCR로 Patient Name 일치율 7.7%
-- **Approach** — 추론 오류 분석으로 NBI 데이터 부족 확인 → NBI 약 3,000장 추가, 해부학 영역 기준 라벨 재정의(총 74,474장), **7 → 4 Class** 재설계
-- **Model** — EfficientNet-B0 (실시간 추론) + Focal Loss + Clamped Class-Balanced Sampling
-- **Ops** — ROI OCR + 다중 프레임 통합, OCR·모델 예측 교차검증으로 Pass/Fail 자동 판정
-- **Results** — Accuracy **0.731 → 0.953**, Macro F1 0.729 → 0.945, Gastro F1 0.609 → 0.985 · OCR 처리 시간 **−68.6%** · Patient Name 일치율 7.7 → 93.5% · 수동 검수 579 → 10건
+- **Problem** — The 7-class model misclassified frames from an under-represented imaging mode and confused informative vs. uninformative frames. Full-screen OCR extracted the correct name field only 7.7% of the time, forcing full manual review.
+- **Approach** — Error analysis traced failures to missing data → added ~3,000 images of the missing mode, redefined labels by region (74,474 images total), and redesigned the taxonomy from **7 → 4 classes**.
+- **Model** — EfficientNet-B0 for real-time inference + Focal Loss + Clamped Class-Balanced Sampling
+- **Ops** — ROI-based OCR with multi-frame aggregation; cross-checked OCR against model predictions for automatic Pass/Fail
+- **Results** — Accuracy **0.731 → 0.953**, Macro F1 0.729 → 0.945 · OCR time **−68.6%** · name match 7.7% → 93.5% · manual review 579 → 10 videos
 
 </details>
 
 <details>
-<summary><b>02. 다중 장비 내시경 전처리 운영·품질 검증 & 학습 데이터 구축</b> · 아이넥스 코퍼레이션 · 2026.01 – Present</summary>
+<summary><b>02. Multi-Vendor Video Preprocessing Pipeline & Dataset Build</b> · Ainex · 2026.01 – Present</summary>
 <br>
 
-- Olympus · Pentax · Fujifilm **3개 제조사, 7종 Processor** 영상 형식 대응
-- 위내시경 4,986건 · 대장내시경 4,079건, 총 **9,065건 (16.20TB, 1,324시간)** 전처리 데이터 구축
-- 원본–Crop 매칭 및 메타데이터 검사로 품질 검증, 처리 완료율 **98.73%**
-- 전처리로 영상 길이 465.48시간 (26.01%) 감소
+- Handled video formats from **3 manufacturers and 7 processor models**
+- Built **9,065 preprocessed videos (16.20 TB, 1,324 hours)** of training data
+- Verified output with source–crop matching and metadata checks: **98.73%** completion rate
+- Cut total video length by 465 hours (26.0%), reducing downstream processing load
 
 </details>
 
 <details>
-<summary><b>03. Cecum 탐지 모델 개선, 장비별 오류 분석 & 제품 배포</b> · 아이넥스 코퍼레이션 · 단독 수행</summary>
+<summary><b>03. Landmark Detection: Cross-Device Error Analysis & Deployment</b> · Ainex · Solo project</summary>
 <br>
 
-- **Problem** — 장비별 영상 특성 차이로 Video-Level 오탐지율 최대 17.8%
-- **Error Analysis** — 비디오 추론 결과와 프레임 GT 비교 → ICV 주름을 AO로 오인하는 공통 False Positive 패턴 발견
-- **Approach** — 오탐·미탐 사례 중심 라벨 정제와 데이터 재구성, 장비별 보강 + Clamped Class-Balanced Sampling. Task-Specific Separation Loss 초기 실험 후 데이터 재구성을 주요 전략으로 채택
-- **Validation** — Train / Valid / Video Test 분리, **5개 장비 · 708개 영상** Video-Level 평가
-- **Deployment** — ENAD 판정 로직 시뮬레이션 환경 구축, 모델 암호화 배포
-- **Results** — 5개 장비 정확도 +0.6 ~ 4.8%p · EPK8020 오탐지율 **17.8% → 5.6%**, CV290 16.2% → 11.5%
+- **Problem** — Device-specific image characteristics pushed video-level false-positive rates as high as 17.8%
+- **Error Analysis** — Compared video-level inference with frame-level ground truth and found one shared false-positive pattern: a visually similar structure being mistaken for the target
+- **Approach** — Refined labels around false positive/negative cases, rebuilt the training set with per-device augmentation and Clamped Class-Balanced Sampling. Prototyped a task-specific separation loss, but data rework gave the larger gain, so it became the main strategy.
+- **Validation** — Separate Train / Valid / Video Test splits; **708 videos from 5 devices** evaluated at video level
+- **Deployment** — Built a simulator that reproduces the product's decision logic, then shipped the model encrypted
+- **Results** — Accuracy +0.6 to 4.8 %p on all 5 devices · worst-case false positives **17.8% → 5.6%**
 
 </details>
 
 <details>
-<summary><b>04. 12-Lead ECG Self-Supervised Learning 부정맥 예측</b> · 시너지에이아이 · 단독 수행</summary>
+<summary><b>04. Masked Self-Supervised ViT for Multi-Channel Signal Prediction</b> · Synergy AI · Solo project</summary>
 <br>
 
-- **Problem** — 기존 ResNet AUROC 0.60으로 사내 목표 미달, 대규모 라벨링 비용
-- **Approach** — 노이즈 제거 · R-Peak Segmentation · 정규화 → CNN/RNN/Transformer 비교 후 **ViT** 채택
-- **SSL** — 무라벨 ECG **10만 건 이상**, Original / Random-Masked 입력, Reconstruction + Contrastive Loss
-- **Results** — Holter Fine-tuning, 5-Fold CV 기준 14일 이내 부정맥 예측 AUROC **0.60 → 0.80** · 사내 2차 버전 배포, SCI 저널 투고
+- **Problem** — The ResNet baseline reached only 0.60 AUROC, and labeling at scale was too costly
+- **Approach** — Denoising, peak-based segmentation and normalization → compared CNN / RNN / Transformer and chose **ViT** for masked SSL
+- **SSL** — Pre-trained on **100K+ unlabeled recordings** with original / random-masked inputs, combining reconstruction and contrastive loss
+- **Results** — Fine-tuned on a downstream dataset; 5-fold CV AUROC **0.60 → 0.80** · shipped as v2, submitted to an SCI journal
 
 </details>
 
@@ -100,10 +101,10 @@
 <summary><b>Additional Research</b> · Super-Resolution · Anomaly Detection · 3D Detection</summary>
 <br>
 
-- **반도체 SEM Super-Resolution** (삼성전자 산학) — Noise Injection 기반 Paired Dataset 생성, PSNR +0.68 dB · SSIM +0.028, *Sensors 2022*
-- **Blind SR & Feature Adaptation** (삼성전자 산학) — 주파수 영역 특징 기반 열화 분류 모듈, 범용 이미지 복원
-- **Burst Super-Resolution** — ERDA 정렬 + Attention Fusion + MAP 추정, **NTIRE 2022 Real 5위 / Synthetic 9위**
-- **자율주행 3D Object Detection** (4인 팀장) — nuScenes mAP 0.5220 → 0.5352, NDS 0.6079 → 0.6170
+- **SEM Image Super-Resolution** (Samsung Electronics) — Noise-injection paired dataset generation for unpaired noisy data; PSNR +0.68 dB, SSIM +0.028; published in *Sensors 2022*
+- **Blind SR & Feature Adaptation** (Samsung Electronics) — Frequency-domain degradation classifier and general-purpose image restoration
+- **Burst Super-Resolution** — ERDA alignment + attention fusion + MAP estimation; **NTIRE 2022 Real 5th / Synthetic 9th**
+- **3D Object Detection for Autonomous Driving** (team lead, 4 members) — nuScenes mAP 0.5220 → 0.5352, NDS 0.6079 → 0.6170
 
 </details>
 
@@ -114,8 +115,8 @@
 - **S.-J. Min\*, Y.-S. Jo\***, S.-J. Kang, "Super-Resolving Methodology for Noisy Unpaired Datasets," *Sensors* 22(20), 8003, 2022. **(SCI, co-first author)** [[DOI]](https://doi.org/10.3390/s22208003)
 - **Y.-C. Nam\*, Y.-S. Jo\***, S.-J. Kang, "Burst Super Resolution Using Enhanced Residual Deformable Alignment and MAP Estimation for Display Resolution Enhancement," *IMID* 2022. **(co-first author)**
 - G. Bhat et al. (incl. Y.-S. Jo), "NTIRE 2022 Burst Super-Resolution Challenge," *CVPR Workshops*, 2022.
-- **조영수**, 이제임스, 강석주, "실시간 Graph-Embedded Convolutional Network를 이용한 이미지 기반의 EEG 감정 분류," 대한전자공학회 추계학술대회, 2022. **(first author)**
-- 나송주, 민성준, 조영수, 강석주, "Feature Adaptation을 사용한 범용적인 Anomaly Detection 구현," 신호처리합동학술대회, 2022.
+- **Y.-S. Jo**, J. Lee, S.-J. Kang, "Image-Based EEG Emotion Classification Using a Real-Time Graph-Embedded Convolutional Network," IEIE Fall Conference, 2022. **(first author)**
+- S.-J. Na, S.-J. Min, Y.-S. Jo, S.-J. Kang, "General-Purpose Anomaly Detection Using Feature Adaptation," Joint Conference on Signal Processing, 2022.
 
 <br>
 
@@ -143,7 +144,7 @@
 
 **Models & Methods** · CNN · ViT · EfficientNet · Self-Supervised Learning · Custom Loss · Fine-tuning · Super-Resolution<br>
 **Data & Evaluation** · Dataset Curation · Error Analysis · Cross-Validation · Video-Level Evaluation · Large-Scale Video Preprocessing<br>
-**Deployment** · Model Encryption · Product Simulation · Docker
+**Deployment** · Model Encryption · Product-Logic Simulation · Docker
 
 <br>
 
